@@ -1,0 +1,143 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About" description="Learn about Harbor - Founded by someone who ran Amazon growth at scale, in-house.">
+    <style>
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        h2 {
+            font-family: 'MazzardL', 'Poppins', sans-serif;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #1E2D52;
+            font-weight: 700;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1E2D52;
+            font-weight: 600;
+        }
+
+        .section-intro {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .about-text ul {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .about-text li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            font-size: 1.05rem;
+            color: #333;
+        }
+
+        .about-text li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #00B8E6;
+            font-weight: bold;
+        }
+
+        .about-visual {
+            background: linear-gradient(135deg, #00B8E6 0%, #1E2D52 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            color: white;
+            text-align: center;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about-visual h3 {
+            color: white;
+        }
+
+        .stat {
+            font-size: 2rem;
+            color: #fff;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+
+        .highlight-box {
+            background: #f5f5f5;
+            padding: 3rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .highlight-box h3 {
+            color: #1E2D52;
+            margin-bottom: 1rem;
+        }
+
+        .highlight-box p {
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <div class="container">
+        <h2>About Harbor</h2>
+        <p class="section-intro">We started because we watched good brands waste money with agencies that didn't understand how to actually grow them.</p>
+
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>How We Got Here</h3>
+                <p>For 3+ years, we ran Amazon growth as an in-house operation—sourcing products, building listings, writing copy, creating content, optimizing SEO, and running paid campaigns. We learned what actually works when you treat the business like it's your own.</p>
+
+                <h3 style="margin-top: 2rem;">What We Learned</h3>
+                <ul>
+                    <li>Your brand keywords are gold. Protect them fiercely.</li>
+                    <li>Volume ≠ Revenue. Smart targeting beats spray and pray.</li>
+                    <li>Real optimization is continuous, not a one-time build.</li>
+                    <li>Agencies that don't care show it in the results.</li>
+                </ul>
+            </div>
+
+            <div class="about-visual">
+                <h3>We Only Work With Brands We Believe In</h3>
+                <p style="margin-top: 1rem; opacity: 0.95;">Selective client base. Long-term growth. Real partnership.</p>
+                <div class="stat">1:3</div>
+                <p style="opacity: 0.9;">We take 1 new client for every 3 inquiries.</p>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <h3>Based in San Diego, serving SoCal brands</h3>
+            <p>Deep roots in Amazon FBA. Close relationships with the brands we work with. Real results from real operators.</p>
+        </div>
+    </div>
+</Layout>

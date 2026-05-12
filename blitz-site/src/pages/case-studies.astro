@@ -1,0 +1,115 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Case Studies" description="BLITZ Agency case studies showing real results from brands we've worked with.">
+    <style>
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        h2 {
+            font-family: 'MazzardL', 'Poppins', sans-serif;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #1E2D52;
+            font-weight: 700;
+        }
+
+        .section-intro {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        .case-study-placeholder {
+            background: white;
+            padding: 3rem;
+            border-radius: 8px;
+            border: 2px dashed #ddd;
+            text-align: center;
+            margin-bottom: 2rem;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .case-study-placeholder h3 {
+            color: #999;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .case-study-placeholder p {
+            color: #ccc;
+            font-size: 0.95rem;
+        }
+
+        .cta-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .cta-section p {
+            color: #666;
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-button {
+            background: #00B8E6;
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s, transform 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .cta-button:hover {
+            background: #0099CC;
+            transform: translateY(-2px);
+        }
+    </style>
+
+    <div class="container">
+        <h2>Results</h2>
+        <p class="section-intro">Here's what we've accomplished with brands we've worked with. Names anonymized, metrics are real.</p>
+
+        <div class="case-studies-container">
+            <div class="case-study-placeholder">
+                <h3>Case Study #1: Eyewear DTC Brand</h3>
+                <p>🔒 Metrics coming soon</p>
+            </div>
+
+            <div class="case-study-placeholder">
+                <h3>Case Study #2: [To Be Added]</h3>
+                <p>🔒 Metrics coming soon</p>
+            </div>
+
+            <div class="case-study-placeholder">
+                <h3>Case Study #3: [To Be Added]</h3>
+                <p>🔒 Metrics coming soon</p>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <p><strong>Want to see the full stories and metrics?</strong> Let's talk.</p>
+            <a href="/contact" class="cta-button">Get in Touch</a>
+        </div>
+    </div>
+</Layout>

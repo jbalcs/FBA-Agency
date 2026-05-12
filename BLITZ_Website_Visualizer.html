@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLITZ Agency - Amazon FBA Growth Partners</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #1E2D52;
+            background: #f8f9fa;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e0e0e0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #1E2D52;
+        }
+
+        .logo-mark {
+            color: #00B8E6;
+            font-weight: 900;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1E2D52;
+            font-weight: 500;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00B8E6;
+        }
+
+        /* Page sections */
+        section {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1E2D52 0%, #0A1428 100%);
+            color: white;
+            padding: 6rem 5% 5rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            background: #00B8E6;
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s, transform 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background: #0099CC;
+            transform: translateY(-2px);
+        }
+
+        /* Content sections */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #1E2D52;
+        }
+
+        .section-intro {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        /* Why We're Different */
+        .problems {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .problem-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-left: 4px solid #ff4444;
+        }
+
+        .problem-card h3 {
+            color: #ff4444;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        .solution-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .solution-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-left: 4px solid #00B8E6;
+            text-align: center;
+        }
+
+        .solution-card h3 {
+            color: #00B8E6;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-top: 2rem;
+        }
+
+        .about-text h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1E2D52;
+        }
+
+        .about-text ul {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .about-text li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            font-size: 1.05rem;
+        }
+
+        .about-text li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #00B8E6;
+            font-weight: bold;
+        }
+
+        .about-visual {
+            background: linear-gradient(135deg, #00B8E6 0%, #1E2D52 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            color: white;
+            text-align: center;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .about-visual h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-top: 4px solid #00B8E6;
+        }
+
+        .service-box h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: #1E2D52;
+        }
+
+        .service-box p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .service-box .label {
+            display: inline-block;
+            background: #f0f0f0;
+            color: #1E2D52;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Case Studies */
+        .case-studies-container {
+            margin-top: 2rem;
+        }
+
+        .case-study-placeholder {
+            background: white;
+            padding: 3rem;
+            border-radius: 8px;
+            border: 2px dashed #ddd;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .case-study-placeholder h3 {
+            color: #999;
+            margin-bottom: 0.5rem;
+        }
+
+        .case-study-placeholder p {
+            color: #ccc;
+            font-size: 0.95rem;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            max-width: 600px;
+            margin: 2rem auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #1E2D52;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #00B8E6;
+            box-shadow: 0 0 0 3px rgba(0,184,230,0.1);
+        }
+
+        /* Footer */
+        footer {
+            background: #1E2D52;
+            color: white;
+            text-align: center;
+            padding: 2rem 5%;
+            margin-top: 4rem;
+            font-size: 0.95rem;
+        }
+
+        footer a {
+            color: #00B8E6;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1.5rem;
+                font-size: 0.9rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .problems,
+            .solution-cards,
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+        }
+
+        .highlight {
+            color: #00B8E6;
+            font-weight: 600;
+        }
+
+        .stat {
+            font-size: 2rem;
+            color: #00B8E6;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo"><span class="logo-mark">B</span>LITZ</div>
+        <ul>
+            <li><a onclick="showSection('home')">Home</a></li>
+            <li><a onclick="showSection('about')">About</a></li>
+            <li><a onclick="showSection('services')">Services</a></li>
+            <li><a onclick="showSection('case-studies')">Case Studies</a></li>
+            <li><a onclick="showSection('contact')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="active">
+        <div class="hero">
+            <h1>Amazon agencies suck.<br><span class="highlight">Here's what different looks like.</span></h1>
+            <p>Most agencies waste your budget on irrelevant keywords and ignore branded search. We protect what's yours and grow what matters.</p>
+            <button class="cta-button" onclick="showSection('contact')">Let's Talk</button>
+        </div>
+
+        <div class="container">
+            <h2>Why Most Agencies Fail</h2>
+            <p class="section-intro">You've probably worked with an agency that promised growth and delivered disappointment. Here's why:</p>
+
+            <div class="problems">
+                <div class="problem-card">
+                    <h3>❌ Loser Keywords</h3>
+                    <p>Agencies bid on high-volume keywords without checking relevance. Your ACOS bleeds while they rack up adspend.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>❌ Unprotected Brand</h3>
+                    <p>Your branded keywords get stolen by competitors. That's YOUR most profitable traffic, and they don't even notice.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>❌ Set It & Forget It</h3>
+                    <p>They build campaigns then disappear. No real optimization, no testing, no actual growth—just monthly invoices.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>❌ They Don't Care</h3>
+                    <p>You're one of 50 clients. They have no incentive to actually grow your business. Just maintain the retainer.</p>
+                </div>
+            </div>
+
+            <h2 style="margin-top: 3rem;">What BLITZ Does Differently</h2>
+            <div class="solution-cards">
+                <div class="solution-card">
+                    <h3>🎯 Smart Keywords</h3>
+                    <p>We target high-intent keywords that actually convert, not volume-chasing noise.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>🛡️ Brand Protection</h3>
+                    <p>Branded keywords are yours. We defend them aggressively so competitors can't steal your traffic.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>⚡ Always Optimizing</h3>
+                    <p>Continuous testing, refinement, and real optimization. Not a single campaign left to stagnate.</p>
+                </div>
+            </div>
+
+            <div class="solution-cards">
+                <div class="solution-card">
+                    <h3>💰 Performance Aligned</h3>
+                    <p>We win when you win. Our pricing is tied to your results, not just hours worked.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>👥 Selective & Hands-On</h3>
+                    <p>We only work with a handful of brands. Yours gets real attention from someone who understands your business.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>📊 Full-Stack Thinking</h3>
+                    <p>We think like you own the business. From product listings to ads to brand strategy—it all connects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <h2>About BLITZ</h2>
+            <p class="section-intro">We started because we got tired of watching good brands waste money with agencies that didn't care.</p>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>How We Got Here</h3>
+                    <p>For 3+ years, we ran Amazon growth as an in-house operation—sourcing products, building listings, writing copy, creating content, optimizing SEO, and running paid campaigns. We learned what actually works when you treat the business like it's your own.</p>
+
+                    <h3 style="margin-top: 2rem;">What We Learned</h3>
+                    <ul>
+                        <li>Your brand keywords are gold. Protect them fiercely.</li>
+                        <li>Volume ≠ Revenue. Smart targeting beats spray and pray.</li>
+                        <li>Real optimization is continuous, not a one-time build.</li>
+                        <li>Agencies that don't care show it in the results.</li>
+                    </ul>
+                </div>
+
+                <div class="about-visual">
+                    <h3>We Only Work With Brands We Believe In</h3>
+                    <p style="margin-top: 1rem; opacity: 0.95;">Selective client base. Long-term growth. Real partnership.</p>
+                    <div class="stat">1:3</div>
+                    <p style="opacity: 0.9;">We take 1 new client for every 3 inquiries.</p>
+                </div>
+            </div>
+
+            <div style="background: #f5f5f5; padding: 3rem; border-radius: 8px; margin-top: 3rem; text-align: center;">
+                <h3 style="color: #1E2D52; margin-bottom: 1rem;">Based in San Diego, serving SoCal brands</h3>
+                <p style="color: #666;">Deep roots in Amazon FBA. Close relationships with the brands we work with. Real results from real operators.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <h2>What We Offer</h2>
+            <p class="section-intro">We handle the full spectrum of Amazon growth—from protecting your brand to running smart campaigns to optimizing every listing detail.</p>
+
+            <div class="services-grid">
+                <div class="service-box">
+                    <h3>Amazon PPC Management</h3>
+                    <p>Campaign strategy, keyword targeting, bid optimization, and budget allocation. We build campaigns around high-intent keywords and continuously test to improve ACOS.</p>
+                    <span class="label">Strategic Ads</span>
+                </div>
+
+                <div class="service-box">
+                    <h3>Branded Keyword Protection</h3>
+                    <p>Defensive strategies to keep competitors out of your brand search terms. Your branded traffic is your most profitable—we make sure it stays yours.</p>
+                    <span class="label">Brand Defense</span>
+                </div>
+
+                <div class="service-box">
+                    <h3>Product Listing Optimization</h3>
+                    <p>Titles, bullets, descriptions, A+ content, and images. We optimize every element for conversion because lowering your ACOS isn't just about ads—it's about CTR and conversion rate.</p>
+                    <span class="label">Conversion Rate</span>
+                </div>
+
+                <div class="service-box">
+                    <h3>Amazon Brand Strategy</h3>
+                    <p>Competitive analysis, market positioning, and growth roadmaps. We look at the big picture to make sure every tactic serves your long-term brand strategy.</p>
+                    <span class="label">Strategic Planning</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section id="case-studies">
+        <div class="container">
+            <h2>Results</h2>
+            <p class="section-intro">Here's what we've accomplished with brands we've worked with. Names anonymized, metrics are real.</p>
+
+            <div class="case-studies-container">
+                <div class="case-study-placeholder">
+                    <h3>Case Study #1: Eyewear DTC Brand</h3>
+                    <p>🔒 Metrics coming soon</p>
+                </div>
+
+                <div class="case-study-placeholder">
+                    <h3>Case Study #2: [To Be Added]</h3>
+                    <p>🔒 Metrics coming soon</p>
+                </div>
+
+                <div class="case-study-placeholder">
+                    <h3>Case Study #3: [To Be Added]</h3>
+                    <p>🔒 Metrics coming soon</p>
+                </div>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: 8px; text-align: center; margin-top: 2rem;">
+                <p style="color: #666; font-size: 1.05rem;">Want to see the full stories and metrics? <strong>Let's talk.</strong></p>
+                <button class="cta-button" onclick="showSection('contact')" style="margin-top: 1rem;">Get in Touch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <h2>Let's Talk</h2>
+            <p class="section-intro" style="text-align: center;">We're selective about the brands we work with, but if you're serious about Amazon growth, let's see if we're a fit.</p>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="John Smith" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="john@company.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Company / Brand Name</label>
+                    <input type="text" placeholder="Your brand" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Current Amazon Ad Spend (monthly)</label>
+                    <input type="text" placeholder="$5K, $25K, etc." required>
+                </div>
+
+                <div class="form-group">
+                    <label>What's your biggest Amazon challenge right now?</label>
+                    <textarea placeholder="Describe what you're struggling with..." required></textarea>
+                </div>
+
+                <button type="submit" class="cta-button" style="width: 100%;">Send Message</button>
+            </form>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <p style="color: #666;">Or reach out directly: <strong>justinmbalconi@gmail.com</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 BLITZ Agency. Amazon FBA Growth Partners.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem;">San Diego, CA | Selective Growth for Serious Brands</p>
+    </footer>
+
+    <script>
+        function showSection(id) {
+            document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
