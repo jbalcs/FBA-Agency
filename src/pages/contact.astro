@@ -14,8 +14,16 @@ import Layout from '../layouts/Layout.astro';
             font-family: 'MazzardL', 'Poppins', sans-serif;
             font-size: 2.2rem;
             margin-bottom: 2rem;
-            color: #1E2D52;
+            color: #1a1a2e;
             font-weight: 700;
+            text-align: center;
+        }
+
+        .contact-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
         }
 
         .contact-wrapper {
@@ -24,7 +32,7 @@ import Layout from '../layouts/Layout.astro';
             background: white;
             padding: 3rem;
             border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border: 1px solid #f0f0f0;
         }
 
         .form-group {
@@ -34,14 +42,14 @@ import Layout from '../layouts/Layout.astro';
         label {
             display: block;
             margin-bottom: 0.5rem;
-            color: #1E2D52;
+            color: #1a1a2e;
             font-weight: 500;
         }
 
         input,
         textarea {
             width: 100%;
-            padding: 0.75rem;
+            padding: 0.8rem;
             border: 1px solid #ddd;
             border-radius: 6px;
             font-family: 'Poppins', sans-serif;
@@ -52,8 +60,8 @@ import Layout from '../layouts/Layout.astro';
         input:focus,
         textarea:focus {
             outline: none;
-            border-color: #00B8E6;
-            box-shadow: 0 0 0 3px rgba(0, 184, 230, 0.1);
+            border-color: #0050FF;
+            box-shadow: 0 0 0 3px rgba(0, 80, 255, 0.1);
         }
 
         textarea {
@@ -62,21 +70,21 @@ import Layout from '../layouts/Layout.astro';
         }
 
         button {
-            background: #00B8E6;
+            background: #0050FF;
             color: white;
             border: none;
-            padding: 1rem 2.5rem;
-            font-size: 1.1rem;
-            border-radius: 6px;
+            padding: 0.9rem 2.5rem;
+            font-size: 1rem;
+            border-radius: 20px;
             cursor: pointer;
             font-weight: 600;
-            transition: background 0.3s, transform 0.2s;
+            transition: background 0.3s;
             width: 100%;
+            font-family: 'Poppins', sans-serif;
         }
 
         button:hover {
-            background: #0099CC;
-            transform: translateY(-2px);
+            background: #0040CC;
         }
 
         .form-note {
@@ -88,8 +96,8 @@ import Layout from '../layouts/Layout.astro';
     </style>
 
     <div class="container">
-        <h2 style="text-align: center;">Let's Talk</h2>
-        <p style="text-align: center; color: #666; margin-bottom: 2rem;">Tell us about your brand and what you're looking to grow.</p>
+        <h2>Let's Talk</h2>
+        <p class="contact-intro">Tell us about your brand and what you're looking to grow.</p>
 
         <div class="contact-wrapper">
             <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">

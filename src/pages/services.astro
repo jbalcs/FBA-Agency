@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Services" description="Harbor services: Amazon brand growth, PPC strategy, brand protection, and market positioning.">
+<Layout title="Services" description="Harbor services: PPC management, brand protection, listing optimization, and full-stack Amazon strategy.">
     <style>
         .container {
             max-width: 1200px;
@@ -14,15 +14,17 @@ import Layout from '../layouts/Layout.astro';
             font-family: 'MazzardL', 'Poppins', sans-serif;
             font-size: 2.2rem;
             margin-bottom: 2rem;
-            color: #1E2D52;
+            color: #1a1a2e;
             font-weight: 700;
+            text-align: center;
         }
 
         .section-intro {
             font-size: 1.1rem;
-            color: #555;
+            color: #666;
             margin-bottom: 3rem;
             line-height: 1.8;
+            text-align: center;
         }
 
         .services-grid {
@@ -36,25 +38,24 @@ import Layout from '../layouts/Layout.astro';
             background: white;
             padding: 2.5rem;
             border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-            border-top: 4px solid #00B8E6;
+            border-left: 4px solid #0050FF;
             transition: transform 0.3s, box-shadow 0.3s;
         }
 
         .service-box:hover {
             transform: translateY(-4px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
         }
 
         .service-box h3 {
             font-size: 1.3rem;
             margin-bottom: 1rem;
-            color: #1E2D52;
+            color: #1a1a2e;
             font-weight: 600;
         }
 
         .service-box p {
-            color: #555;
+            color: #666;
             line-height: 1.8;
             margin-bottom: 1rem;
         }
@@ -62,7 +63,7 @@ import Layout from '../layouts/Layout.astro';
         .label {
             display: inline-block;
             background: #f0f0f0;
-            color: #1E2D52;
+            color: #1a1a2e;
             padding: 0.4rem 1rem;
             border-radius: 20px;
             font-size: 0.85rem;
@@ -70,40 +71,95 @@ import Layout from '../layouts/Layout.astro';
             font-weight: 500;
         }
 
+        .why-section {
+            background: #f9f9f9;
+            padding: 3rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .why-section h3 {
+            color: #1a1a2e;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .why-item {
+            text-align: center;
+        }
+
+        .why-item strong {
+            display: block;
+            color: #FF6B35;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
         @media (max-width: 768px) {
             .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .why-grid {
                 grid-template-columns: 1fr;
             }
         }
     </style>
 
     <div class="container">
-        <h2>What We Offer</h2>
-        <p class="section-intro">We handle the full spectrum of Amazon growth—from protecting your brand to running smart campaigns to optimizing every listing detail.</p>
+        <h2>What We Handle</h2>
+        <p class="section-intro">We manage the full spectrum of Amazon so you don't have to think about it.</p>
 
         <div class="services-grid">
             <div class="service-box">
-                <h3>Amazon PPC Management</h3>
-                <p>Campaign strategy, keyword targeting, bid optimization, and budget allocation. We build campaigns around high-intent keywords and continuously test to improve ACOS.</p>
-                <span class="label">Strategic Ads</span>
+                <h3>PPC Management</h3>
+                <p>Campaign strategy, keyword targeting, bid optimization, and budget allocation. We build around high-intent keywords and test continuously to improve your ACOS.</p>
+                <span class="label">Strategic Growth</span>
             </div>
 
             <div class="service-box">
                 <h3>Branded Keyword Protection</h3>
-                <p>Defensive strategies to keep competitors out of your brand search terms. Your branded traffic is your most profitable—we make sure it stays yours.</p>
+                <p>Your brand search terms are your most profitable traffic. We defend them aggressively so competitors can't steal what's yours.</p>
                 <span class="label">Brand Defense</span>
             </div>
 
             <div class="service-box">
-                <h3>Product Listing Optimization</h3>
-                <p>Titles, bullets, descriptions, A+ content, and images. We optimize every element for conversion because lowering your ACOS isn't just about ads—it's about CTR and conversion rate.</p>
+                <h3>Listing Optimization</h3>
+                <p>Titles, bullets, descriptions, A+ content. Every element optimized for conversion because lowering your ACOS isn't just about ads—it's about CTR and conversion rate.</p>
                 <span class="label">Conversion Rate</span>
             </div>
 
             <div class="service-box">
-                <h3>Amazon Brand Strategy</h3>
-                <p>Competitive analysis, market positioning, and growth roadmaps. We look at the big picture to make sure every tactic serves your long-term brand strategy.</p>
-                <span class="label">Strategic Planning</span>
+                <h3>Market Intelligence</h3>
+                <p>Competitive analysis, pricing strategy, and market positioning. We look at the big picture to make sure every tactic serves your long-term brand growth.</p>
+                <span class="label">Strategy</span>
+            </div>
+        </div>
+
+        <div class="why-section">
+            <h3>Why This Matters</h3>
+            <div class="why-grid">
+                <div class="why-item">
+                    <strong>Hands-On</strong>
+                    <p>We don't delegate your account. Real people manage your business.</p>
+                </div>
+                <div class="why-item">
+                    <strong>Full-Stack</strong>
+                    <p>Every element works together. Not siloed. Not fragmented.</p>
+                </div>
+                <div class="why-item">
+                    <strong>Results-Focused</strong>
+                    <p>We win when you win. Your growth is our growth.</p>
+                </div>
             </div>
         </div>
     </div>

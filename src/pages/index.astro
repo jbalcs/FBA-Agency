@@ -2,55 +2,130 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Home" description="Harbor - Premium Amazon brand growth. We grow your brand the right way.">
+<Layout title="Home" description="Harbor - Premium Amazon brand growth. Done worrying about Amazon? That's where we come in.">
     <style>
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, #1E2D52 0%, #0A1428 100%);
-            color: white;
-            padding: 6rem 5% 5rem;
-            text-align: center;
+            background: white;
+            padding: 6rem 5% 4rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
         }
 
-        .hero h1 {
+        .hero-left h1 {
             font-family: 'MazzardL', 'Poppins', sans-serif;
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            line-height: 1.2;
+            font-size: 2.8rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+            color: #1a1a2e;
             font-weight: 700;
         }
 
-        .hero p {
-            font-size: 1.3rem;
-            margin-bottom: 2rem;
-            opacity: 0.95;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
+        .colored-text {
+            color: #0050FF;
         }
 
-        .highlight {
-            color: #00B8E6;
+        .colored-text-orange {
+            color: #FF6B35;
+        }
+
+        .colored-text-tan {
+            color: #D4A574;
+        }
+
+        .hero-left p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .bullet-points {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .bullet-points li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        .bullet-icon {
+            width: 24px;
+            height: 24px;
+            background: #FF6B35;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .hero-right {
+            background: linear-gradient(135deg, #f5f5f5 0%, #efefef 100%);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-right h3 {
+            font-size: 1.3rem;
+            color: #1a1a2e;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #555;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
         }
 
         .cta-button {
-            background: #00B8E6;
+            background: #0050FF;
             color: white;
             border: none;
-            padding: 1rem 2.5rem;
-            font-size: 1.1rem;
-            border-radius: 6px;
+            padding: 0.8rem 2rem;
+            font-size: 1rem;
+            border-radius: 20px;
             cursor: pointer;
             font-weight: 600;
-            transition: background 0.3s, transform 0.2s;
-            text-decoration: none;
-            display: inline-block;
+            transition: background 0.3s;
             font-family: 'Poppins', sans-serif;
         }
 
         .cta-button:hover {
-            background: #0099CC;
-            transform: translateY(-2px);
+            background: #0040CC;
         }
 
         /* Container */
@@ -63,172 +138,176 @@ import Layout from '../layouts/Layout.astro';
         h2 {
             font-family: 'MazzardL', 'Poppins', sans-serif;
             font-size: 2.2rem;
-            margin-bottom: 2rem;
-            color: #1E2D52;
+            margin-bottom: 3rem;
+            color: #1a1a2e;
             font-weight: 700;
+            text-align: center;
         }
 
-        .section-intro {
+        /* Carousel */
+        .carousel-section {
+            background: #f9f9f9;
+            padding: 3rem 5%;
+            overflow: hidden;
+        }
+
+        .carousel-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .carousel-label {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .carousel {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: scroll 30s linear infinite;
+        }
+
+        .carousel img {
+            height: 50px;
+            width: auto;
+            opacity: 0.6;
+            transition: opacity 0.3s;
+        }
+
+        .carousel img:hover {
+            opacity: 1;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Services Section */
+        .services-section {
+            background: white;
+        }
+
+        .services-intro {
             font-size: 1.1rem;
-            color: #555;
+            color: #666;
+            text-align: center;
             margin-bottom: 3rem;
             line-height: 1.8;
         }
 
-        /* Problems Grid */
-        .problems {
+        .services-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            margin: 2rem 0 3rem;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1.5rem;
         }
 
-        .problem-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-            border-left: 4px solid #ff4444;
-        }
-
-        .problem-card h3 {
-            color: #ff4444;
-            margin-bottom: 0.8rem;
-            font-size: 1.2rem;
-            font-weight: 600;
-        }
-
-        /* Solutions Grid */
-        .solution-cards {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .solution-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-            border-left: 4px solid #00B8E6;
+        .service-item {
             text-align: center;
-        }
-
-        .solution-card h3 {
-            color: #00B8E6;
-            margin-bottom: 1rem;
-            font-size: 1.3rem;
-            font-weight: 600;
-        }
-
-        .solution-card-icon {
-            width: 80px;
-            height: 80px;
-            margin: 0 auto 1rem;
-            background: #f0f9ff;
+            padding: 1.5rem;
+            background: #f9f9f9;
             border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            transition: transform 0.3s;
         }
 
-        .solution-card-icon img {
-            width: 50px;
-            height: 50px;
+        .service-item:hover {
+            transform: translateY(-4px);
+            background: #f0f0f0;
         }
 
+        .service-item h3 {
+            color: #1a1a2e;
+            font-size: 1rem;
+            font-weight: 600;
+            line-height: 1.5;
+        }
+
+        /* Responsive */
         @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .hero p {
-                font-size: 1.1rem;
-            }
-
-            .problems,
-            .solution-cards {
+            .hero {
                 grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-left h1 {
+                font-size: 1.8rem;
             }
         }
     </style>
 
     <div class="hero">
-        <h1>Most Amazon agencies miss the point.<br><span class="highlight">We build real brands.</span></h1>
-        <p>You didn't build your brand to compete on price. We help you own your market—through smart ads, brand protection, and strategic growth that compounds.</p>
-        <a href="/contact" class="cta-button">Let's Talk</a>
+        <div class="hero-left">
+            <h1>Done worrying about <span class="colored-text">Amazon?</span> <span class="colored-text-orange">That's where</span> <span class="colored-text-tan">we come in.</span></h1>
+            <p>We're the selective growth partner behind premium Amazon brands. We handle everything so you can focus on running your business.</p>
+            <ul class="bullet-points">
+                <li><span class="bullet-icon">✓</span>Smart keyword strategy & brand protection</li>
+                <li><span class="bullet-icon">✓</span>Hands-on management (not set-it-and-forget-it)</li>
+                <li><span class="bullet-icon">✓</span>Real partnership, not a transaction</li>
+            </ul>
+        </div>
+        <div class="hero-right">
+            <h3>What industry are you in?</h3>
+            <div class="form-group">
+                <select>
+                    <option value="">Select an option</option>
+                    <option value="supplements">Supplements & Wellness</option>
+                    <option value="apparel">Apparel & Fashion</option>
+                    <option value="sports">Sports & Outdoors</option>
+                    <option value="home">Home & Kitchen</option>
+                    <option value="beauty">Beauty & Personal Care</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <button class="cta-button">Next</button>
+        </div>
     </div>
 
-    <div class="container">
-        <h2>Why Most Agencies Fail</h2>
-        <p class="section-intro">You've probably worked with an agency that promised growth and delivered disappointment. Here's why:</p>
-
-        <div class="problems">
-            <div class="problem-card">
-                <h3>❌ Loser Keywords</h3>
-                <p>Agencies bid on high-volume keywords without checking relevance. Your ACOS bleeds while they rack up adspend.</p>
-            </div>
-            <div class="problem-card">
-                <h3>❌ Unprotected Brand</h3>
-                <p>Your branded keywords get stolen by competitors. That's YOUR most profitable traffic, and they don't even notice.</p>
-            </div>
-            <div class="problem-card">
-                <h3>❌ Set It & Forget It</h3>
-                <p>They build campaigns then disappear. No real optimization, no testing, no actual growth—just monthly invoices.</p>
-            </div>
-            <div class="problem-card">
-                <h3>❌ They Don't Care</h3>
-                <p>You're one of 50 clients. They have no incentive to actually grow your business. Just maintain the retainer.</p>
+    <div class="carousel-section">
+        <div class="carousel-container">
+            <p class="carousel-label">Trusted by brands we believe in</p>
+            <div class="carousel">
+                <div style="display: flex; gap: 3rem; min-width: 100%;">
+                    <img src="/icons/icon-06.png" alt="Brand 1" style="opacity: 0.7; height: 40px;">
+                    <img src="/icons/icon-09.png" alt="Brand 2" style="opacity: 0.7; height: 40px;">
+                    <img src="/icons/icon-12.png" alt="Brand 3" style="opacity: 0.7; height: 40px;">
+                    <img src="/icons/icon-15.png" alt="Brand 4" style="opacity: 0.7; height: 40px;">
+                    <img src="/icons/icon-18.png" alt="Brand 5" style="opacity: 0.7; height: 40px;">
+                    <img src="/icons/icon-20.png" alt="Brand 6" style="opacity: 0.7; height: 40px;">
+                </div>
             </div>
         </div>
+    </div>
 
-        <h2 style="margin-top: 3rem;">What Harbor Does Differently</h2>
-        <div class="solution-cards">
-            <div class="solution-card">
-                <div class="solution-card-icon">
-                    <img src="/icons/icon-06.png" alt="Smart Keywords">
+    <div class="services-section">
+        <div class="container">
+            <h2>Your full-service growth partner</h2>
+            <p class="services-intro">We handle every aspect of your Amazon presence so you never have to worry about it again.</p>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>PPC Management</h3>
                 </div>
-                <h3>Smart Keywords</h3>
-                <p>We target high-intent keywords that actually convert, not volume-chasing noise.</p>
-            </div>
-            <div class="solution-card">
-                <div class="solution-card-icon">
-                    <img src="/icons/icon-09.png" alt="Brand Protection">
+                <div class="service-item">
+                    <h3>Brand Protection</h3>
                 </div>
-                <h3>Brand Protection</h3>
-                <p>Branded keywords are yours. We defend them aggressively so competitors can't steal your traffic.</p>
-            </div>
-            <div class="solution-card">
-                <div class="solution-card-icon">
-                    <img src="/icons/icon-12.png" alt="Always Optimizing">
+                <div class="service-item">
+                    <h3>Listing Optimization</h3>
                 </div>
-                <h3>Always Optimizing</h3>
-                <p>Continuous testing, refinement, and real optimization. Not a single campaign left to stagnate.</p>
-            </div>
-        </div>
-
-        <div class="solution-cards">
-            <div class="solution-card">
-                <div class="solution-card-icon">
-                    <img src="/icons/icon-15.png" alt="Performance Aligned">
+                <div class="service-item">
+                    <h3>Market Analysis</h3>
                 </div>
-                <h3>Performance Aligned</h3>
-                <p>We win when you win. Our pricing is tied to your results, not just hours worked.</p>
-            </div>
-            <div class="solution-card">
-                <div class="solution-card-icon">
-                    <img src="/icons/icon-18.png" alt="Selective & Hands-On">
+                <div class="service-item">
+                    <h3>Brand Strategy</h3>
                 </div>
-                <h3>Selective & Hands-On</h3>
-                <p>We only work with a handful of brands. Yours gets real attention from someone who understands your business.</p>
-            </div>
-            <div class="solution-card">
-                <div class="solution-card-icon">
-                    <img src="/icons/icon-20.png" alt="Full-Stack Thinking">
-                </div>
-                <h3>Full-Stack Thinking</h3>
-                <p>We think like you own the business. From product listings to ads to brand strategy—it all connects.</p>
             </div>
         </div>
     </div>

@@ -14,51 +14,84 @@ import Layout from '../layouts/Layout.astro';
             font-family: 'MazzardL', 'Poppins', sans-serif;
             font-size: 2.2rem;
             margin-bottom: 2rem;
-            color: #1E2D52;
+            color: #1a1a2e;
             font-weight: 700;
+            text-align: center;
         }
 
         .section-intro {
             font-size: 1.1rem;
-            color: #555;
+            color: #666;
             margin-bottom: 3rem;
             line-height: 1.8;
+            text-align: center;
         }
 
         .case-study {
             background: white;
-            padding: 3rem;
+            padding: 2.5rem;
             border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
             margin-bottom: 2rem;
-            border-left: 4px solid #00B8E6;
+            border-left: 4px solid #0050FF;
         }
 
         .case-study h3 {
             font-size: 1.5rem;
-            color: #1E2D52;
-            margin-bottom: 1rem;
+            color: #1a1a2e;
+            margin-bottom: 0.8rem;
             font-weight: 600;
         }
 
+        .case-study p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
         .placeholder {
-            background: #f5f5f5;
+            background: #f9f9f9;
             padding: 2rem;
             border-radius: 6px;
             text-align: center;
             color: #999;
         }
+
+        .cta-section {
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .cta-section p {
+            color: #666;
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-button {
+            background: #0050FF;
+            color: white;
+            padding: 0.9rem 2.5rem;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #0040CC;
+        }
     </style>
 
     <div class="container">
-        <h2>Case Studies</h2>
-        <p class="section-intro">Real results from real brands we've partnered with. Coming soon with detailed metrics and outcomes.</p>
+        <h2>Our Results</h2>
+        <p class="section-intro">Real growth from brands we partner with.</p>
 
         <div class="case-study">
             <h3>Kiaura Eyewear</h3>
-            <p>Growth-focused eyewear brand. Full PPC management, branded keyword protection, and listing optimization.</p>
+            <p>Premium eyewear brand. Full PPC management, branded keyword protection, and listing optimization.</p>
             <div class="placeholder">
-                📊 Case study metrics coming soon
+                📊 Detailed metrics coming soon
             </div>
         </div>
 
@@ -66,13 +99,13 @@ import Layout from '../layouts/Layout.astro';
             <h3>Low Tide Golf</h3>
             <p>Premium golf apparel brand. Strategic PPC expansion and market positioning.</p>
             <div class="placeholder">
-                📊 Case study metrics coming soon
+                📊 Detailed metrics coming soon
             </div>
         </div>
 
-        <div style="text-align: center; margin-top: 3rem;">
-            <p style="color: #666; font-size: 1.1rem;">Want to see what real growth looks like?</p>
-            <a href="/contact" style="display: inline-block; background: #00B8E6; color: white; padding: 1rem 2.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; margin-top: 1rem;">Get in Touch</a>
+        <div class="cta-section">
+            <p>Want to see what real growth looks like?</p>
+            <a href="/contact" class="cta-button">Get in Touch</a>
         </div>
     </div>
 </Layout>
