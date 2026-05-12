@@ -1,0 +1,235 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Home" description="Harbor - Premium Amazon brand growth. We grow your brand the right way.">
+    <style>
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1E2D52 0%, #0A1428 100%);
+            color: white;
+            padding: 6rem 5% 5rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: 'MazzardL', 'Poppins', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .highlight {
+            color: #00B8E6;
+        }
+
+        .cta-button {
+            background: #00B8E6;
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s, transform 0.2s;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .cta-button:hover {
+            background: #0099CC;
+            transform: translateY(-2px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        h2 {
+            font-family: 'MazzardL', 'Poppins', sans-serif;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #1E2D52;
+            font-weight: 700;
+        }
+
+        .section-intro {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        /* Problems Grid */
+        .problems {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .problem-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-left: 4px solid #ff4444;
+        }
+
+        .problem-card h3 {
+            color: #ff4444;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        /* Solutions Grid */
+        .solution-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .solution-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-left: 4px solid #00B8E6;
+            text-align: center;
+        }
+
+        .solution-card h3 {
+            color: #00B8E6;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .solution-card-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1rem;
+            background: #f0f9ff;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .solution-card-icon img {
+            width: 50px;
+            height: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .problems,
+            .solution-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <div class="hero">
+        <h1>Most Amazon agencies miss the point.<br><span class="highlight">We build real brands.</span></h1>
+        <p>You didn't build your brand to compete on price. We help you own your market—through smart ads, brand protection, and strategic growth that compounds.</p>
+        <a href="/contact" class="cta-button">Let's Talk</a>
+    </div>
+
+    <div class="container">
+        <h2>Why Most Agencies Fail</h2>
+        <p class="section-intro">You've probably worked with an agency that promised growth and delivered disappointment. Here's why:</p>
+
+        <div class="problems">
+            <div class="problem-card">
+                <h3>❌ Loser Keywords</h3>
+                <p>Agencies bid on high-volume keywords without checking relevance. Your ACOS bleeds while they rack up adspend.</p>
+            </div>
+            <div class="problem-card">
+                <h3>❌ Unprotected Brand</h3>
+                <p>Your branded keywords get stolen by competitors. That's YOUR most profitable traffic, and they don't even notice.</p>
+            </div>
+            <div class="problem-card">
+                <h3>❌ Set It & Forget It</h3>
+                <p>They build campaigns then disappear. No real optimization, no testing, no actual growth—just monthly invoices.</p>
+            </div>
+            <div class="problem-card">
+                <h3>❌ They Don't Care</h3>
+                <p>You're one of 50 clients. They have no incentive to actually grow your business. Just maintain the retainer.</p>
+            </div>
+        </div>
+
+        <h2 style="margin-top: 3rem;">What Harbor Does Differently</h2>
+        <div class="solution-cards">
+            <div class="solution-card">
+                <div class="solution-card-icon">
+                    <img src="/icons/icon-06.png" alt="Smart Keywords">
+                </div>
+                <h3>Smart Keywords</h3>
+                <p>We target high-intent keywords that actually convert, not volume-chasing noise.</p>
+            </div>
+            <div class="solution-card">
+                <div class="solution-card-icon">
+                    <img src="/icons/icon-09.png" alt="Brand Protection">
+                </div>
+                <h3>Brand Protection</h3>
+                <p>Branded keywords are yours. We defend them aggressively so competitors can't steal your traffic.</p>
+            </div>
+            <div class="solution-card">
+                <div class="solution-card-icon">
+                    <img src="/icons/icon-12.png" alt="Always Optimizing">
+                </div>
+                <h3>Always Optimizing</h3>
+                <p>Continuous testing, refinement, and real optimization. Not a single campaign left to stagnate.</p>
+            </div>
+        </div>
+
+        <div class="solution-cards">
+            <div class="solution-card">
+                <div class="solution-card-icon">
+                    <img src="/icons/icon-15.png" alt="Performance Aligned">
+                </div>
+                <h3>Performance Aligned</h3>
+                <p>We win when you win. Our pricing is tied to your results, not just hours worked.</p>
+            </div>
+            <div class="solution-card">
+                <div class="solution-card-icon">
+                    <img src="/icons/icon-18.png" alt="Selective & Hands-On">
+                </div>
+                <h3>Selective & Hands-On</h3>
+                <p>We only work with a handful of brands. Yours gets real attention from someone who understands your business.</p>
+            </div>
+            <div class="solution-card">
+                <div class="solution-card-icon">
+                    <img src="/icons/icon-20.png" alt="Full-Stack Thinking">
+                </div>
+                <h3>Full-Stack Thinking</h3>
+                <p>We think like you own the business. From product listings to ads to brand strategy—it all connects.</p>
+            </div>
+        </div>
+    </div>
+</Layout>
